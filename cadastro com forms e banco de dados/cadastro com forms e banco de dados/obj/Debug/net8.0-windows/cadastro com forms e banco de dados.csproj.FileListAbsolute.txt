@@ -1,0 +1,33 @@
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\cadastro com forms e banco de dados.exe
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\cadastro com forms e banco de dados.deps.json
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\cadastro com forms e banco de dados.runtimeconfig.json
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\cadastro com forms e banco de dados.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\cadastro com forms e banco de dados.pdb
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\EntityFramework.SqlServer.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\EntityFramework.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\System.Data.SQLite.EF6.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\obj\Debug\net8.0-windows\cadastro com forms e banco de dados.csproj.AssemblyReference.cache
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\obj\Debug\net8.0-windows\cadastro_com_forms_e_banco_de_dados.Form1.resources
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\obj\Debug\net8.0-windows\cadastro_com_forms_e_banco_de_dados.Properties.Resources.resources
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\obj\Debug\net8.0-windows\cadastro com forms e banco de dados.csproj.GenerateResource.cache
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\obj\Debug\net8.0-windows\cadastro com forms e banco de dados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\obj\Debug\net8.0-windows\cadastro com forms e banco de dados.AssemblyInfoInputs.cache
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\obj\Debug\net8.0-windows\cadastro com forms e banco de dados.AssemblyInfo.cs
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\obj\Debug\net8.0-windows\cadastro com forms e banco de dados.csproj.CoreCompileInputs.cache
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\obj\Debug\net8.0-windows\cadastro.A5A893A3.Up2Date
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\obj\Debug\net8.0-windows\cadastro com forms e banco de dados.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\obj\Debug\net8.0-windows\refint\cadastro com forms e banco de dados.dll
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\obj\Debug\net8.0-windows\cadastro com forms e banco de dados.pdb
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\obj\Debug\net8.0-windows\cadastro com forms e banco de dados.genruntimeconfig.cache
+C:\Users\1670482422007\source\repos\cadastro com forms e banco de dados\cadastro com forms e banco de dados\obj\Debug\net8.0-windows\ref\cadastro com forms e banco de dados.dll
